@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir -p public
           cp index.html public/index.html
+          cp -R assets public/assets
           cp signup.html public/signup.html
           cp login.html public/login.html
           cp dashboard.html public/dashboard.html
